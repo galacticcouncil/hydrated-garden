@@ -159,6 +159,7 @@ Master catalog of all pages in the wiki. Updated on every ingest.
 - [[wiki/otc-trading\|otc-trading]] — Peer-to-peer OTC trades with Omnipool price alignment
 - [[wiki/lbp\|lbp]] — Liquidity Bootstrapping Pools for token launches
 - [[wiki/ice\|ice]] — Intent Composing Engine (upcoming intent-based trading)
+- [[wiki/oif\|oif]] — Open Intents Framework / ERC-7683 (external intent standard; ICE counterpart)
 - [[wiki/stableswap\|stableswap]] — Stablecoin-optimized AMM pools
 - [[wiki/xyk-pools\|xyk-pools]] — Classic constant-product pools (permissionless listing)
 
@@ -167,7 +168,8 @@ Master catalog of all pages in the wiki. Updated on every ingest.
 - [[wiki/snowbridge\|snowbridge]] — Trustless Polkadot↔Ethereum bridge
 - [[wiki/wormhole\|wormhole]] — Multi-chain bridge for broader connectivity
 - [[wiki/pallet-frontier\|pallet-frontier]] — EVM compatibility layer (MetaMask, Solidity tooling)
+- [[wiki/oif\|oif]] — Open Intents Framework / ERC-7683 cross-chain intent standard (external; ICE interop)
 
 ## Analyses
 
-*No analyses yet. Ask a question and we can file the answer here if it's worth keeping.*
+- [[wiki/note-ice-oif-integration\|note-ice-oif-integration]] — How ICE could adopt ERC-7683/OIF to open to external solvers; compatibility + effort (Mode A endpoint vs. Mode B native)

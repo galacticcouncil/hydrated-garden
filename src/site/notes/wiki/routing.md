@@ -19,6 +19,7 @@ Task → pages cheat sheet for Claude Code working on [[wiki/hydration\|hydratio
 - "Schedule DCA / TWAP" → [[wiki/pallet-dca\|pallet-dca]], [[wiki/dca\|dca]]
 - "OTC / peer-to-peer trades" → [[wiki/pallet-otc\|pallet-otc]], [[wiki/otc-trading\|otc-trading]]
 - "ICE intent engine" → [[wiki/ice\|ice]]
+- "Integrate external solvers / ERC-7683 / Open Intents Framework (OIF)" → [[wiki/oif\|oif]], [[wiki/ice\|ice]], [[wiki/note-ice-oif-integration\|note-ice-oif-integration]], [[wiki/hydration-precompiles\|hydration-precompiles]], [[wiki/pallet-otc-settlements\|pallet-otc-settlements]]
 
 ## Trading SDK (TypeScript)
 

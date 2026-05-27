@@ -74,6 +74,8 @@ All protocol decisions flow through [[wiki/opengov\|opengov]] — Polkadot's on-
 
 As a [[wiki/polkadot\|polkadot]] parachain, Hydration inherits shared security and uses [[wiki/xcm\|xcm]] for native cross-chain messaging. Connections beyond Polkadot use [[wiki/snowbridge\|snowbridge]] (trustless Ethereum bridge) and [[wiki/wormhole\|wormhole]]. The XC SDK supports transfers across Polkadot, EVM chains (Ethereum, Base, Arbitrum), Solana, and Sui.
 
+On the intents front, the upcoming [[wiki/ice\|ICE]] (Intent Composing Engine) is Hydration's vertically integrated, runtime-level intent engine; its external counterpart is the [[wiki/oif\|Open Intents Framework]] / ERC-7683 standard. The two are complementary — Hydration's existing EVM substrate (see [[wiki/hydration-precompiles\|hydration-precompiles]]) and permissionless solver pattern ([[wiki/pallet-otc-settlements\|pallet-otc-settlements]]) put it in a strong position to expose an ERC-7683 settler surface and open to external solvers; see [[wiki/note-ice-oif-integration\|note-ice-oif-integration]] for the compatibility & effort analysis.
+
 ## Wiki Status
 
 **Sources ingested:** 7 (protocol overview, Omnipool deep dive, SDK codebase, hydration-node codebase, papi docs, polkadot-api codebase, hydration-ui codebase)
